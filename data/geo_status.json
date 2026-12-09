@@ -1,12 +1,12 @@
 {
- "inicio": "2026-12-08T16:52:19.247900+00:00",
- "imoveis": 4078,
- "consultas_novas": 35,
- "localizados": 2512,
+ "inicio": "2026-12-09T19:05:35.206856+00:00",
+ "imoveis": 4310,
+ "consultas_novas": 71,
+ "localizados": 2539,
  "por_nivel": {
-  "rua": 1760,
-  "bairro": 752
+  "rua": 1778,
+  "bairro": 761
  },
- "pontos_comerciais_osm": 229904,
- "fim": "2026-12-08T17:23:56.130541+00:00"
+ "pontos_comerciais_osm": 229930,
+ "fim": "2026-12-09T19:58:56.980149+00:00"
 }
